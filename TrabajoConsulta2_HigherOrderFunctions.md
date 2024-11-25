@@ -151,6 +151,16 @@ El error es igual al valor absoluto de la resta entre el valor esperado y el val
 * Retorno de la Función:
 
 -La función retorna el valor absoluto de la diferencia, que es el error absoluto entre los dos valores. Este es un número positivo o cero que nos indica la magnitud de la diferencia entre el valor esperado y el valor obtenido.
+
+Resultados:
+            Resultado 1: 7.333333333333333, Error 1: 0.0033333333333329662
+            Resultado 2: 8.0, Error 2: 0.0
+            Resultado 3: 4.666666666666667, Error 3: 1.3336666666666668
+            Resultado 4: 1.0999999999999999, Error 4: 0.0013899999999997803
+            Resultado 5: 1.7188611518765928, Error 5: 5.811518765928003E-4
+            Resultado 6: 0.8288488508162422, Error 6: 4.2185081624213083E-4
+            Resultado 7: 0.7833333333333333, Error 7: 0.0020646666666667146
+
 </p>
 </details>
 
