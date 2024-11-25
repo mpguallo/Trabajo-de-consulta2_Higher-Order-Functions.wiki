@@ -62,7 +62,7 @@ La función integracion devuelve un número de tipo Double, que es el resultado 
 
 Descripción del resultado: El valor devuelto es una aproximación del área bajo la curva de la función en el intervalo [a,b], calculado utilizando la fórmula de Simpson 1/3.
 
-                                              def integracion(funcion: Double => Double, a: Double, b: Double): Double
+                                    def integracion(funcion: Double => Double, a: Double, b: Double): Double
 
 ### 3.2 ¿Cuáles son los parámetros que recibe la función? 
 
